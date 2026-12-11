@@ -9,7 +9,7 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/8030544?u=40f2973d5c698a678ffcd885bc47856be43fd0ba&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><p dir=\"auto\">Amend description to match PostgreSQL version in the configuration example. The configuration code example showed v18, but the description of the example showed v14. This change merely makes the two version references match.</p>\n\n<h2 dir=\"auto\">Things done</h2>\n\n<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> Fits <a href=\"https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md\">CONTRIBUTING.md</a>, [pkgs/README.md], [maintainers/README.md] and other READMEs.</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Completed task\" checked=\"\"> Follows the <a href=\"https://github.com/NixOS/nixpkgs/blob/master/CONTRIBUTING.md#automationai-policy\">automation/AI policy</a>.</li>\n</ul>",
             "url": "https://github.com/NixOS/nixpkgs/pull/597648",
             "title": "doc/nixos: fix postgres version in manual text",
-            "date_modified": "2026-12-10T20:40:41.000Z",
+            "date_modified": "2026-12-11T14:09:17.000Z",
             "date_published": "2026-12-04T20:51:41.000Z",
             "author": {
                 "name": "dehylton",
